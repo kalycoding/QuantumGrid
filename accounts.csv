@@ -1,0 +1,292 @@
+account_id,org_id,handle,display_name,account_type,followers,following,verified,created_at,location
+ACC00001,ORG0001,@pulse_product51,Pulse Foods PLC Product,product,23627,2275,false,2009-01-07,Nairobi
+ACC00002,ORG0001,@pulse92,Pulse Foods PLC,official,1575,225,false,2018-01-05,Nairobi
+ACC00003,ORG0002,@crest_support83,Crest Cloud Ltd Support,support,4814,373,false,2023-08-05,Kumasi
+ACC00004,ORG0003,@terra_founder69,Terra Bank Group Founder,founder,10063,954,false,2013-06-11,Accra
+ACC00005,ORG0003,@terra_careers27,Terra Bank Group Careers,careers,42428,2372,false,2021-02-06,Accra
+ACC00006,ORG0004,@delta_careers26,Delta Cloud Co Careers,careers,176409,248,false,2012-08-13,Manchester
+ACC00007,ORG0005,@drift_support83,Drift Media Ltd Support,support,714,2752,true,2015-05-02,Nairobi
+ACC00008,ORG0005,@drift_careers22,Drift Media Ltd Careers,careers,810,615,true,2021-11-25,Nairobi
+ACC00009,ORG0006,@terra_careers26,Terra Analytics Inc Careers,careers,406,1547,false,2009-05-05,Seattle
+ACC00010,ORG0006,@terra_founder3,Terra Analytics Inc Founder,founder,10529,2653,false,2018-04-21,Seattle
+ACC00011,ORG0006,@terra_support25,Terra Analytics Inc Support,support,24563,2362,false,2010-11-24,Seattle
+ACC00012,ORG0007,@mesa_careers66,Mesa Capital Co Careers,careers,2495,1201,true,2018-05-14,Abuja
+ACC00013,ORG0007,@mesa_support41,Mesa Capital Co Support,support,2598,1511,false,2011-04-08,Abuja
+ACC00014,ORG0008,@ridge_founder15,Ridge Works Ltd Founder,founder,599,379,false,2023-10-19,Cape Town
+ACC00015,ORG0008,@ridge_product51,Ridge Works Ltd Product,product,116,2456,false,2014-12-12,Cape Town
+ACC00016,ORG0008,@ridge_support36,Ridge Works Ltd Support,support,2831,1451,false,2014-10-29,Cape Town
+ACC00017,ORG0009,@grid_founder41,Grid Retail PLC Founder,founder,3015,1919,false,2011-04-24,Abuja
+ACC00018,ORG0009,@grid_careers69,Grid Retail PLC Careers,careers,2343,661,false,2009-05-03,Abuja
+ACC00019,ORG0010,@willow_support43,Willow Analytics Co Support,support,592,1456,false,2021-07-22,London
+ACC00020,ORG0011,@ember_support41,Ember Capital PLC Support,support,2036,2829,false,2016-05-07,Accra
+ACC00021,ORG0011,@ember_founder7,Ember Capital PLC Founder,founder,1946,2894,false,2018-03-31,Accra
+ACC00022,ORG0011,@ember_product35,Ember Capital PLC Product,product,215885,1632,false,2019-01-20,Accra
+ACC00023,ORG0012,@jade11,Jade Systems Ltd,official,18039,833,false,2013-09-17,Cape Town
+ACC00024,ORG0012,@jade_founder77,Jade Systems Ltd Founder,founder,1863,405,false,2020-11-29,Cape Town
+ACC00025,ORG0013,@orbit_support63,Orbit Mobility Ltd Support,support,28776,499,false,2009-06-07,Austin
+ACC00026,ORG0013,@orbit_founder1,Orbit Mobility Ltd Founder,founder,7448,662,true,2017-04-18,Austin
+ACC00027,ORG0013,@orbit29,Orbit Mobility Ltd,official,1180,1746,false,2023-05-16,Austin
+ACC00028,ORG0014,@willow_founder73,Willow Media Group Founder,founder,18631,273,false,2018-07-29,Kano
+ACC00029,ORG0015,@lumen_support1,Lumen Networks Co Support,support,795,2391,false,2018-09-25,Cape Town
+ACC00030,ORG0016,@delta_careers8,Delta Mobility Ltd Careers,careers,4190,955,true,2024-02-09,Kumasi
+ACC00031,ORG0016,@delta15,Delta Mobility Ltd,official,344,366,false,2010-09-14,Kumasi
+ACC00032,ORG0017,@apex_support22,Apex Logistics Group Support,support,25672,797,false,2010-10-19,Lagos
+ACC00033,ORG0017,@apex49,Apex Logistics Group,official,13770,2510,false,2017-06-11,Lagos
+ACC00034,ORG0017,@apex_founder86,Apex Logistics Group Founder,founder,3734,2527,false,2022-09-25,Lagos
+ACC00035,ORG0018,@blue_support28,Blue Retail Ltd Support,support,2669,392,false,2024-12-07,London
+ACC00036,ORG0019,@ridge_product11,Ridge Logistics PLC Product,product,8469,1488,true,2019-10-11,Kano
+ACC00037,ORG0019,@ridge_support13,Ridge Logistics PLC Support,support,4797,2215,true,2023-05-21,Kano
+ACC00038,ORG0019,@ridge_founder86,Ridge Logistics PLC Founder,founder,2959,320,true,2009-11-03,Kano
+ACC00039,ORG0020,@grid_careers52,Grid Retail Group Careers,careers,62614,73,false,2012-11-17,London
+ACC00040,ORG0020,@grid_founder82,Grid Retail Group Founder,founder,1329,1005,false,2019-05-29,London
+ACC00041,ORG0021,@grid_founder11,Grid Networks PLC Founder,founder,20191,1284,false,2016-08-24,Johannesburg
+ACC00042,ORG0021,@grid_support69,Grid Networks PLC Support,support,182,2742,false,2015-11-28,Johannesburg
+ACC00043,ORG0021,@grid_careers56,Grid Networks PLC Careers,careers,4733,844,false,2024-01-11,Johannesburg
+ACC00044,ORG0022,@pulse92,Pulse Foods Ltd,official,23063,1125,true,2023-05-12,Cape Town
+ACC00045,ORG0022,@pulse_support29,Pulse Foods Ltd Support,support,3242,2285,false,2022-04-25,Cape Town
+ACC00046,ORG0022,@pulse_founder66,Pulse Foods Ltd Founder,founder,8728,815,true,2019-05-22,Cape Town
+ACC00047,ORG0023,@solar_founder44,Solar Capital PLC Founder,founder,2316,2130,false,2018-09-09,Kumasi
+ACC00048,ORG0024,@nimbus_product22,Nimbus Analytics Ltd Product,product,1747,579,false,2014-09-25,London
+ACC00049,ORG0025,@nimbus_founder85,Nimbus Networks Group Founder,founder,13564,615,false,2013-09-08,Cape Town
+ACC00050,ORG0025,@nimbus_careers24,Nimbus Networks Group Careers,careers,3132,2014,true,2011-11-25,Cape Town
+ACC00051,ORG0026,@nimbus_careers94,Nimbus Systems PLC Careers,careers,796,2891,true,2018-05-17,Nairobi
+ACC00052,ORG0026,@nimbus_product81,Nimbus Systems PLC Product,product,11750,720,false,2021-11-10,Nairobi
+ACC00053,ORG0027,@zenith_careers11,Zenith Capital Inc Careers,careers,13037,2619,true,2010-01-05,Abuja
+ACC00054,ORG0027,@zenith_founder24,Zenith Capital Inc Founder,founder,501,720,false,2018-11-18,Abuja
+ACC00055,ORG0028,@nova_careers47,Nova Labs Group Careers,careers,304,545,false,2025-03-06,Seattle
+ACC00056,ORG0028,@nova84,Nova Labs Group,official,174,656,false,2020-02-03,Seattle
+ACC00057,ORG0029,@zenith_support66,Zenith Cloud Ltd Support,support,1600,2584,false,2023-10-15,Dubai
+ACC00058,ORG0029,@zenith_product47,Zenith Cloud Ltd Product,product,948,2709,false,2009-10-21,Dubai
+ACC00059,ORG0030,@atlas_product90,Atlas Labs Group Product,product,1435,2519,true,2020-08-15,Abuja
+ACC00060,ORG0030,@atlas_careers83,Atlas Labs Group Careers,careers,1075,323,false,2014-07-31,Abuja
+ACC00061,ORG0031,@helix27,Helix Capital PLC,official,7270,100,false,2015-03-19,Manchester
+ACC00062,ORG0031,@helix_support97,Helix Capital PLC Support,support,1188,2109,true,2012-06-30,Manchester
+ACC00063,ORG0031,@helix_founder1,Helix Capital PLC Founder,founder,1342,1722,false,2022-07-23,Manchester
+ACC00064,ORG0032,@pulse96,Pulse Works PLC,official,456,2924,false,2021-04-29,Kano
+ACC00065,ORG0033,@jade_product59,Jade Labs PLC Product,product,67019,1283,false,2019-08-16,Accra
+ACC00066,ORG0033,@jade33,Jade Labs PLC,official,3151,316,false,2019-11-14,Accra
+ACC00067,ORG0033,@jade_careers70,Jade Labs PLC Careers,careers,281,2024,true,2022-12-23,Accra
+ACC00068,ORG0034,@nimbus12,Nimbus Labs PLC,official,152,1759,false,2024-02-24,Kumasi
+ACC00069,ORG0034,@nimbus_support92,Nimbus Labs PLC Support,support,3731,2375,true,2009-03-30,Kumasi
+ACC00070,ORG0034,@nimbus_founder33,Nimbus Labs PLC Founder,founder,271,351,true,2009-11-25,Kumasi
+ACC00071,ORG0035,@orbit_product17,Orbit Capital Inc Product,product,15356,939,false,2019-02-15,Accra
+ACC00072,ORG0035,@orbit75,Orbit Capital Inc,official,537,2672,false,2023-02-22,Accra
+ACC00073,ORG0036,@mesa_founder68,Mesa Networks Co Founder,founder,334,1754,true,2019-05-18,Dubai
+ACC00074,ORG0036,@mesa_support69,Mesa Networks Co Support,support,9008,472,false,2015-04-07,Dubai
+ACC00075,ORG0037,@echo_support56,Echo Analytics Co Support,support,658,905,true,2012-06-01,Mombasa
+ACC00076,ORG0038,@solar_support2,Solar Health Inc Support,support,2140,533,true,2024-03-01,New York
+ACC00077,ORG0038,@solar_founder89,Solar Health Inc Founder,founder,320,2369,true,2022-10-11,New York
+ACC00078,ORG0039,@quanta_support16,Quanta Works Group Support,support,4878,137,true,2021-03-31,Cape Town
+ACC00079,ORG0040,@orbit_support7,Orbit Energy Co Support,support,385,908,false,2016-01-23,Accra
+ACC00080,ORG0040,@orbit17,Orbit Energy Co,official,12152,2338,true,2024-12-20,Accra
+ACC00081,ORG0040,@orbit_founder38,Orbit Energy Co Founder,founder,176,1942,false,2014-03-01,Accra
+ACC00082,ORG0041,@orbit_careers89,Orbit Labs Group Careers,careers,59,940,false,2020-03-14,Lagos
+ACC00083,ORG0042,@blue2,Blue Cloud PLC,official,26928,1210,true,2018-12-15,Lagos
+ACC00084,ORG0042,@blue_founder37,Blue Cloud PLC Founder,founder,6109,1340,false,2024-06-23,Lagos
+ACC00085,ORG0043,@delta_founder64,Delta Logistics PLC Founder,founder,633,486,false,2021-12-11,Mombasa
+ACC00086,ORG0043,@delta_product56,Delta Logistics PLC Product,product,2164,1371,true,2009-10-15,Mombasa
+ACC00087,ORG0043,@delta_careers50,Delta Logistics PLC Careers,careers,4289,2512,false,2012-05-09,Mombasa
+ACC00088,ORG0044,@mesa_support61,Mesa Labs PLC Support,support,1979,427,false,2023-08-05,Accra
+ACC00089,ORG0044,@mesa_careers13,Mesa Labs PLC Careers,careers,2688,2728,false,2012-12-21,Accra
+ACC00090,ORG0044,@mesa_product33,Mesa Labs PLC Product,product,4995,2747,false,2017-10-25,Accra
+ACC00091,ORG0045,@bolt95,Bolt Media Group,official,871,643,false,2018-01-03,Dubai
+ACC00092,ORG0046,@ember_founder24,Ember Mobility Inc Founder,founder,1030,1954,false,2016-05-20,Nairobi
+ACC00093,ORG0046,@ember_product40,Ember Mobility Inc Product,product,587,1136,false,2016-09-16,Nairobi
+ACC00094,ORG0046,@ember96,Ember Mobility Inc,official,1558,1202,true,2013-12-02,Nairobi
+ACC00095,ORG0047,@kite_careers50,Kite Mobility Group Careers,careers,312,2811,true,2024-09-26,Abu Dhabi
+ACC00096,ORG0047,@kite_product24,Kite Mobility Group Product,product,6315,349,false,2023-04-17,Abu Dhabi
+ACC00097,ORG0047,@kite_support92,Kite Mobility Group Support,support,49405,2841,true,2015-05-07,Abu Dhabi
+ACC00098,ORG0048,@drift_careers61,Drift Works Inc Careers,careers,3472,413,false,2009-12-25,Cape Town
+ACC00099,ORG0048,@drift13,Drift Works Inc,official,4986,1851,false,2009-08-13,Cape Town
+ACC00100,ORG0048,@drift_founder66,Drift Works Inc Founder,founder,1031,274,true,2024-01-28,Cape Town
+ACC00101,ORG0049,@cedar_support8,Cedar Capital Inc Support,support,39746,2292,true,2015-11-21,Accra
+ACC00102,ORG0050,@kite_support24,Kite Media Co Support,support,14583,1010,true,2023-06-21,Johannesburg
+ACC00103,ORG0050,@kite69,Kite Media Co,official,2911,304,false,2017-07-17,Johannesburg
+ACC00104,ORG0051,@delta_product38,Delta Health Group Product,product,2611,372,false,2012-12-14,Cape Town
+ACC00105,ORG0052,@jade_careers70,Jade Foods Inc Careers,careers,758,2921,true,2016-05-25,Johannesburg
+ACC00106,ORG0052,@jade29,Jade Foods Inc,official,1990,1083,true,2012-03-11,Johannesburg
+ACC00107,ORG0053,@crest20,Crest Foods Group,official,22673,1176,true,2014-03-17,Lagos
+ACC00108,ORG0054,@orbit_founder95,Orbit Logistics Inc Founder,founder,588,2638,true,2023-05-09,Accra
+ACC00109,ORG0055,@iron_careers52,Iron Networks Ltd Careers,careers,1757,774,false,2015-09-04,Kano
+ACC00110,ORG0055,@iron_support56,Iron Networks Ltd Support,support,3206,420,false,2009-03-26,Kano
+ACC00111,ORG0056,@terra_support65,Terra Foods Co Support,support,7218,431,true,2016-11-11,Nairobi
+ACC00112,ORG0056,@terra_founder24,Terra Foods Co Founder,founder,4696,1118,false,2017-07-27,Nairobi
+ACC00113,ORG0056,@terra_product90,Terra Foods Co Product,product,7756,2842,false,2011-06-03,Nairobi
+ACC00114,ORG0057,@quanta_product81,Quanta Analytics Ltd Product,product,160,1923,false,2017-10-21,Austin
+ACC00115,ORG0057,@quanta_support19,Quanta Analytics Ltd Support,support,32699,107,false,2024-04-19,Austin
+ACC00116,ORG0057,@quanta61,Quanta Analytics Ltd,official,10504,45,true,2023-04-06,Austin
+ACC00117,ORG0058,@drift86,Drift Networks Inc,official,5268,2941,true,2016-06-23,Cape Town
+ACC00118,ORG0059,@kite_support16,Kite Networks Group Support,support,4581,2007,true,2021-01-16,Mombasa
+ACC00119,ORG0059,@kite_product52,Kite Networks Group Product,product,44214,2324,true,2025-02-08,Mombasa
+ACC00120,ORG0060,@solar_support7,Solar Works Ltd Support,support,9527,2866,true,2025-04-25,Nairobi
+ACC00121,ORG0060,@solar64,Solar Works Ltd,official,1805,2468,false,2014-11-20,Nairobi
+ACC00122,ORG0061,@solar_support16,Solar Retail Ltd Support,support,5612,1589,false,2024-08-21,Abuja
+ACC00123,ORG0061,@solar_product95,Solar Retail Ltd Product,product,2880,1413,false,2025-02-28,Abuja
+ACC00124,ORG0062,@terra_product72,Terra Health Co Product,product,2536,2104,false,2022-02-01,Cape Town
+ACC00125,ORG0062,@terra_founder87,Terra Health Co Founder,founder,3184,672,false,2012-08-28,Cape Town
+ACC00126,ORG0063,@ridge20,Ridge Labs Ltd,official,5912,1079,true,2012-04-05,Accra
+ACC00127,ORG0063,@ridge_founder54,Ridge Labs Ltd Founder,founder,8682,1669,false,2016-12-20,Accra
+ACC00128,ORG0064,@iron_support25,Iron Analytics PLC Support,support,9082,367,true,2010-04-05,Manchester
+ACC00129,ORG0064,@iron75,Iron Analytics PLC,official,215,2406,false,2022-08-29,Manchester
+ACC00130,ORG0065,@nova54,Nova Mobility Group,official,1902,2824,false,2014-08-16,Kano
+ACC00131,ORG0065,@nova_careers51,Nova Mobility Group Careers,careers,9046,1033,false,2017-03-16,Kano
+ACC00132,ORG0065,@nova_support80,Nova Mobility Group Support,support,2955,2420,false,2023-06-20,Kano
+ACC00133,ORG0066,@ember_support56,Ember Works Ltd Support,support,892,2218,false,2014-12-18,Cape Town
+ACC00134,ORG0067,@iron_careers16,Iron Analytics Ltd Careers,careers,3725,95,false,2022-04-15,Seattle
+ACC00135,ORG0067,@iron_support73,Iron Analytics Ltd Support,support,8117,675,false,2016-03-07,Seattle
+ACC00136,ORG0067,@iron_product22,Iron Analytics Ltd Product,product,9995,105,false,2014-12-23,Seattle
+ACC00137,ORG0068,@unity_careers7,Unity Capital Ltd Careers,careers,3179,2431,false,2021-07-05,Cape Town
+ACC00138,ORG0069,@atlas_founder83,Atlas Labs Ltd Founder,founder,480,1586,false,2021-02-08,Cape Town
+ACC00139,ORG0069,@atlas4,Atlas Labs Ltd,official,2013,463,false,2016-01-09,Cape Town
+ACC00140,ORG0070,@mesa_careers58,Mesa Works PLC Careers,careers,1286,1082,false,2016-12-16,Manchester
+ACC00141,ORG0070,@mesa_support36,Mesa Works PLC Support,support,643,1350,false,2018-04-22,Manchester
+ACC00142,ORG0070,@mesa75,Mesa Works PLC,official,3353,2362,true,2024-04-12,Manchester
+ACC00143,ORG0071,@zenith28,Zenith Media Inc,official,1994,2983,true,2016-04-17,Cape Town
+ACC00144,ORG0072,@jade_product16,Jade Works Inc Product,product,18959,2118,true,2016-02-06,London
+ACC00145,ORG0072,@jade_support24,Jade Works Inc Support,support,1873,879,true,2011-07-10,London
+ACC00146,ORG0073,@forge_support20,Forge Networks Group Support,support,996,1683,true,2020-02-10,Nairobi
+ACC00147,ORG0074,@grid42,Grid Systems PLC,official,2873,2810,false,2011-05-02,Kano
+ACC00148,ORG0074,@grid_support49,Grid Systems PLC Support,support,1626,1449,false,2020-07-22,Kano
+ACC00149,ORG0074,@grid_founder75,Grid Systems PLC Founder,founder,67549,2151,false,2013-07-06,Kano
+ACC00150,ORG0075,@lumen_support95,Lumen Media Ltd Support,support,1796,613,false,2021-09-06,London
+ACC00151,ORG0075,@lumen_careers75,Lumen Media Ltd Careers,careers,10019,1121,false,2016-12-04,London
+ACC00152,ORG0076,@vertex18,Vertex Analytics PLC,official,4658,910,true,2021-01-26,Johannesburg
+ACC00153,ORG0076,@vertex_founder31,Vertex Analytics PLC Founder,founder,2020,646,true,2014-10-03,Johannesburg
+ACC00154,ORG0077,@solar12,Solar Health PLC,official,36735,114,false,2009-04-01,Manchester
+ACC00155,ORG0078,@nova_founder12,Nova Cloud Inc Founder,founder,1402,1709,false,2018-07-22,Dubai
+ACC00156,ORG0078,@nova99,Nova Cloud Inc,official,5915,1817,false,2021-12-29,Dubai
+ACC00157,ORG0078,@nova_product60,Nova Cloud Inc Product,product,2271,1410,true,2016-03-04,Dubai
+ACC00158,ORG0079,@drift68,Drift Systems Inc,official,2327,2069,false,2010-07-03,Abu Dhabi
+ACC00159,ORG0080,@forge_founder61,Forge Health Inc Founder,founder,627,1034,false,2019-06-04,Seattle
+ACC00160,ORG0080,@forge21,Forge Health Inc,official,2976,2663,true,2020-10-16,Seattle
+ACC00161,ORG0081,@delta_product70,Delta Networks Inc Product,product,2580,1507,false,2020-05-02,Abu Dhabi
+ACC00162,ORG0081,@delta_support55,Delta Networks Inc Support,support,172,1826,false,2019-07-31,Abu Dhabi
+ACC00163,ORG0082,@blue_careers88,Blue Logistics Ltd Careers,careers,514,2134,false,2017-10-12,Accra
+ACC00164,ORG0082,@blue_founder21,Blue Logistics Ltd Founder,founder,827,1115,false,2021-11-24,Accra
+ACC00165,ORG0083,@helix56,Helix Retail Co,official,7507,2065,false,2024-04-06,Mombasa
+ACC00166,ORG0084,@nova_product36,Nova Networks PLC Product,product,411,2443,true,2019-11-30,Seattle
+ACC00167,ORG0084,@nova_founder51,Nova Networks PLC Founder,founder,2059,2899,false,2010-06-08,Seattle
+ACC00168,ORG0085,@crest44,Crest Systems PLC,official,1321,1888,false,2024-07-03,Abuja
+ACC00169,ORG0086,@grid_product66,Grid Health Co Product,product,2079,1326,true,2018-12-20,Accra
+ACC00170,ORG0086,@grid_founder49,Grid Health Co Founder,founder,1846,866,false,2023-01-16,Accra
+ACC00171,ORG0087,@vertex21,Vertex Works Group,official,2337,709,true,2010-12-19,Abu Dhabi
+ACC00172,ORG0087,@vertex_founder70,Vertex Works Group Founder,founder,1856,2807,true,2013-04-11,Abu Dhabi
+ACC00173,ORG0088,@ridge_founder87,Ridge Cloud Ltd Founder,founder,274,317,false,2024-09-14,Abuja
+ACC00174,ORG0089,@iron22,Iron Works Co,official,10553,35,false,2025-05-01,Cape Town
+ACC00175,ORG0089,@iron_product83,Iron Works Co Product,product,9080,504,false,2020-08-16,Cape Town
+ACC00176,ORG0089,@iron_careers2,Iron Works Co Careers,careers,3631,2059,false,2016-09-29,Cape Town
+ACC00177,ORG0090,@echo_support46,Echo Works PLC Support,support,102813,2968,true,2016-06-13,Johannesburg
+ACC00178,ORG0090,@echo_careers86,Echo Works PLC Careers,careers,999,933,false,2014-05-06,Johannesburg
+ACC00179,ORG0090,@echo97,Echo Works PLC,official,1146,540,false,2023-07-18,Johannesburg
+ACC00180,ORG0091,@grid_support74,Grid Analytics Group Support,support,25168,1929,false,2024-06-23,Johannesburg
+ACC00181,ORG0092,@ridge72,Ridge Analytics Group,official,103102,508,false,2012-03-27,Mombasa
+ACC00182,ORG0093,@delta87,Delta Capital Ltd,official,7116,166,true,2025-04-23,Abuja
+ACC00183,ORG0094,@ridge_support59,Ridge Labs Co Support,support,1555,2107,false,2020-11-10,Kumasi
+ACC00184,ORG0094,@ridge_founder59,Ridge Labs Co Founder,founder,12508,860,false,2024-06-10,Kumasi
+ACC00185,ORG0095,@cedar_support56,Cedar Analytics Group Support,support,1315,1074,true,2009-04-08,Mombasa
+ACC00186,ORG0095,@cedar_careers14,Cedar Analytics Group Careers,careers,2349,1054,true,2021-12-12,Mombasa
+ACC00187,ORG0095,@cedar_founder22,Cedar Analytics Group Founder,founder,824,1089,false,2018-02-12,Mombasa
+ACC00188,ORG0096,@solar_founder71,Solar Health Group Founder,founder,6268,1396,false,2020-02-18,Kano
+ACC00189,ORG0096,@solar_product58,Solar Health Group Product,product,481,2592,true,2009-10-12,Kano
+ACC00190,ORG0097,@mesa26,Mesa Analytics Inc,official,7928,1110,false,2019-11-05,Abu Dhabi
+ACC00191,ORG0098,@jade_product37,Jade Networks Inc Product,product,7059,2143,false,2024-02-22,Austin
+ACC00192,ORG0098,@jade_founder40,Jade Networks Inc Founder,founder,2962,473,true,2019-02-23,Austin
+ACC00193,ORG0099,@willow_founder33,Willow Bank Group Founder,founder,950,779,false,2022-07-14,Mombasa
+ACC00194,ORG0099,@willow_careers89,Willow Bank Group Careers,careers,4184,2973,false,2010-08-07,Mombasa
+ACC00195,ORG0099,@willow_product54,Willow Bank Group Product,product,1417,923,false,2016-11-19,Mombasa
+ACC00196,ORG0100,@mesa_founder92,Mesa Mobility PLC Founder,founder,36308,600,true,2013-10-09,Kano
+ACC00197,ORG0100,@mesa_support91,Mesa Mobility PLC Support,support,79,575,false,2010-08-12,Kano
+ACC00198,ORG0100,@mesa_product31,Mesa Mobility PLC Product,product,1489,144,false,2018-11-11,Kano
+ACC00199,ORG0101,@iron_founder87,Iron Labs Co Founder,founder,1029,733,true,2009-06-08,Johannesburg
+ACC00200,ORG0101,@iron_careers64,Iron Labs Co Careers,careers,65334,1786,false,2020-12-20,Johannesburg
+ACC00201,ORG0102,@vertex_product94,Vertex Energy Inc Product,product,10712,711,true,2018-02-25,Abuja
+ACC00202,ORG0102,@vertex_careers21,Vertex Energy Inc Careers,careers,191547,1294,false,2014-07-19,Abuja
+ACC00203,ORG0103,@zenith_founder59,Zenith Foods Ltd Founder,founder,40196,2866,true,2021-11-16,Dubai
+ACC00204,ORG0104,@helix_support89,Helix Cloud Co Support,support,17413,313,true,2024-07-20,Nairobi
+ACC00205,ORG0104,@helix_product4,Helix Cloud Co Product,product,2814,124,false,2013-11-24,Nairobi
+ACC00206,ORG0104,@helix_careers97,Helix Cloud Co Careers,careers,50764,1365,false,2013-04-19,Nairobi
+ACC00207,ORG0105,@terra_support58,Terra Works PLC Support,support,1379,2655,false,2022-05-09,Kano
+ACC00208,ORG0105,@terra94,Terra Works PLC,official,2082,368,true,2013-10-27,Kano
+ACC00209,ORG0105,@terra_careers39,Terra Works PLC Careers,careers,454,2568,true,2014-04-02,Kano
+ACC00210,ORG0106,@unity_founder8,Unity Networks Ltd Founder,founder,9790,1628,true,2022-07-16,Cape Town
+ACC00211,ORG0107,@apex_product58,Apex Health PLC Product,product,494,746,true,2018-08-14,London
+ACC00212,ORG0107,@apex_support40,Apex Health PLC Support,support,3375,2367,false,2017-11-19,London
+ACC00213,ORG0108,@kite79,Kite Foods Ltd,official,1027,2465,true,2009-12-10,Mombasa
+ACC00214,ORG0109,@quanta_careers26,Quanta Analytics Inc Careers,careers,4476,2408,false,2025-04-28,Manchester
+ACC00215,ORG0110,@nimbus_founder60,Nimbus Bank Co Founder,founder,3885,434,false,2021-06-30,New York
+ACC00216,ORG0110,@nimbus67,Nimbus Bank Co,official,6252,59,false,2015-12-18,New York
+ACC00217,ORG0111,@apex_product93,Apex Health Inc Product,product,137,1703,false,2009-01-24,Johannesburg
+ACC00218,ORG0111,@apex80,Apex Health Inc,official,3865,1105,false,2012-10-31,Johannesburg
+ACC00219,ORG0112,@orbit_product77,Orbit Systems Ltd Product,product,4379,1483,true,2017-05-29,Abu Dhabi
+ACC00220,ORG0112,@orbit_careers89,Orbit Systems Ltd Careers,careers,868,1639,false,2011-10-19,Abu Dhabi
+ACC00221,ORG0113,@crest_founder70,Crest Mobility PLC Founder,founder,3633,30,true,2011-12-26,Dubai
+ACC00222,ORG0114,@nimbus_founder60,Nimbus Health Co Founder,founder,1154,2567,true,2009-01-26,Cape Town
+ACC00223,ORG0115,@jade89,Jade Analytics Inc,official,4176,2183,true,2017-02-15,Accra
+ACC00224,ORG0115,@jade_founder50,Jade Analytics Inc Founder,founder,5915,432,true,2023-06-18,Accra
+ACC00225,ORG0115,@jade_careers38,Jade Analytics Inc Careers,careers,82249,1856,false,2024-05-04,Accra
+ACC00226,ORG0116,@bolt86,Bolt Energy Inc,official,11864,1491,false,2018-07-13,Accra
+ACC00227,ORG0116,@bolt_founder22,Bolt Energy Inc Founder,founder,24722,985,false,2017-03-11,Accra
+ACC00228,ORG0116,@bolt_product49,Bolt Energy Inc Product,product,17282,517,true,2021-03-04,Accra
+ACC00229,ORG0117,@ember40,Ember Retail PLC,official,331,2441,false,2014-05-18,Kano
+ACC00230,ORG0117,@ember_careers38,Ember Retail PLC Careers,careers,1001,738,false,2022-06-12,Kano
+ACC00231,ORG0118,@terra16,Terra Retail Group,official,1886,1965,false,2013-06-12,Dubai
+ACC00232,ORG0119,@grid_careers97,Grid Energy PLC Careers,careers,554,2450,true,2020-06-12,Dubai
+ACC00233,ORG0119,@grid_support17,Grid Energy PLC Support,support,24825,1598,true,2011-04-03,Dubai
+ACC00234,ORG0120,@terra_careers12,Terra Retail PLC Careers,careers,12784,35,false,2022-04-28,Accra
+ACC00235,ORG0120,@terra_product15,Terra Retail PLC Product,product,1258,246,false,2017-03-09,Accra
+ACC00236,ORG0120,@terra_support24,Terra Retail PLC Support,support,10127,948,true,2021-05-31,Accra
+ACC00237,ORG0121,@unity_careers50,Unity Cloud PLC Careers,careers,887,2803,false,2010-12-12,Abu Dhabi
+ACC00238,ORG0122,@helix68,Helix Mobility Inc,official,3053,1726,false,2024-10-28,Kumasi
+ACC00239,ORG0122,@helix_product23,Helix Mobility Inc Product,product,293,2571,true,2024-08-30,Kumasi
+ACC00240,ORG0122,@helix_support32,Helix Mobility Inc Support,support,363,240,false,2009-09-06,Kumasi
+ACC00241,ORG0123,@kite_careers75,Kite Health Inc Careers,careers,2721,1251,false,2024-08-11,Mombasa
+ACC00242,ORG0124,@echo_founder96,Echo Health Inc Founder,founder,1466,2459,false,2025-03-31,Cape Town
+ACC00243,ORG0125,@jade_support75,Jade Media Ltd Support,support,24,2113,false,2011-06-25,Accra
+ACC00244,ORG0125,@jade_product58,Jade Media Ltd Product,product,4035,2698,false,2012-07-05,Accra
+ACC00245,ORG0125,@jade_founder51,Jade Media Ltd Founder,founder,34,266,true,2017-07-04,Accra
+ACC00246,ORG0126,@nova_founder96,Nova Health PLC Founder,founder,1134,1490,false,2017-10-10,Cape Town
+ACC00247,ORG0127,@blue_product16,Blue Foods PLC Product,product,3704,626,false,2019-10-11,Nairobi
+ACC00248,ORG0127,@blue15,Blue Foods PLC,official,9991,1002,true,2015-07-08,Nairobi
+ACC00249,ORG0127,@blue_careers3,Blue Foods PLC Careers,careers,32643,1729,true,2017-02-05,Nairobi
+ACC00250,ORG0128,@vertex_product53,Vertex Networks Group Product,product,4315,225,false,2012-02-06,Abuja
+ACC00251,ORG0128,@vertex_support60,Vertex Networks Group Support,support,4684,1013,false,2021-06-04,Abuja
+ACC00252,ORG0128,@vertex_careers48,Vertex Networks Group Careers,careers,1495,2956,true,2025-02-05,Abuja
+ACC00253,ORG0129,@ember_support62,Ember Systems Co Support,support,9194,1873,true,2023-02-12,Kano
+ACC00254,ORG0130,@ridge_support58,Ridge Cloud Co Support,support,117,1766,false,2014-07-06,Mombasa
+ACC00255,ORG0131,@terra_founder15,Terra Logistics Ltd Founder,founder,31241,2926,false,2012-11-12,New York
+ACC00256,ORG0131,@terra_product18,Terra Logistics Ltd Product,product,3510,740,false,2014-04-15,New York
+ACC00257,ORG0132,@echo_support61,Echo Mobility Co Support,support,15697,717,true,2019-05-04,Johannesburg
+ACC00258,ORG0132,@echo_careers34,Echo Mobility Co Careers,careers,3187,1961,false,2022-11-02,Johannesburg
+ACC00259,ORG0133,@apex_careers74,Apex Capital Ltd Careers,careers,238,2351,true,2015-03-24,Accra
+ACC00260,ORG0133,@apex_support80,Apex Capital Ltd Support,support,875,1654,false,2017-01-10,Accra
+ACC00261,ORG0134,@ridge_product59,Ridge Labs PLC Product,product,526,2365,false,2010-12-29,Austin
+ACC00262,ORG0135,@apex_founder9,Apex Networks Co Founder,founder,3368,1398,false,2015-11-09,Accra
+ACC00263,ORG0135,@apex57,Apex Networks Co,official,18235,677,true,2020-03-23,Accra
+ACC00264,ORG0135,@apex_support83,Apex Networks Co Support,support,20269,1587,false,2022-02-02,Accra
+ACC00265,ORG0136,@pulse94,Pulse Systems PLC,official,189,622,false,2013-12-28,Johannesburg
+ACC00266,ORG0136,@pulse_product92,Pulse Systems PLC Product,product,1483,892,true,2019-09-18,Johannesburg
+ACC00267,ORG0137,@zenith_product57,Zenith Mobility Co Product,product,17475,406,true,2020-10-04,Seattle
+ACC00268,ORG0138,@nimbus_support32,Nimbus Logistics Inc Support,support,608,672,true,2017-07-30,Abu Dhabi
+ACC00269,ORG0138,@nimbus81,Nimbus Logistics Inc,official,192,1448,false,2011-05-20,Abu Dhabi
+ACC00270,ORG0139,@unity18,Unity Media Ltd,official,1782,1420,false,2018-08-24,New York
+ACC00271,ORG0139,@unity_founder65,Unity Media Ltd Founder,founder,302,347,false,2018-07-23,New York
+ACC00272,ORG0139,@unity_support35,Unity Media Ltd Support,support,2565,217,false,2009-09-29,New York
+ACC00273,ORG0140,@iron_support45,Iron Labs Ltd Support,support,17584,563,false,2011-03-29,Accra
+ACC00274,ORG0140,@iron_product2,Iron Labs Ltd Product,product,10511,1922,true,2013-07-04,Accra
+ACC00275,ORG0141,@atlas_founder20,Atlas Logistics Inc Founder,founder,49850,26,false,2017-06-07,Johannesburg
+ACC00276,ORG0141,@atlas_product37,Atlas Logistics Inc Product,product,860,2080,false,2020-05-30,Johannesburg
+ACC00277,ORG0142,@iron_careers6,Iron Foods PLC Careers,careers,10812,1702,false,2019-01-18,Kano
+ACC00278,ORG0142,@iron_founder60,Iron Foods PLC Founder,founder,9814,2327,false,2011-09-11,Kano
+ACC00279,ORG0143,@quanta51,Quanta Logistics Co,official,2881,958,true,2018-07-16,Seattle
+ACC00280,ORG0143,@quanta_founder49,Quanta Logistics Co Founder,founder,431,361,false,2022-10-18,Seattle
+ACC00281,ORG0144,@ridge_product53,Ridge Analytics Co Product,product,1813,1631,false,2012-12-09,Johannesburg
+ACC00282,ORG0145,@mesa_careers34,Mesa Logistics Ltd Careers,careers,25278,2534,false,2011-04-13,Accra
+ACC00283,ORG0146,@apex_product29,Apex Labs PLC Product,product,2414,1619,false,2016-10-30,Manchester
+ACC00284,ORG0146,@apex_careers65,Apex Labs PLC Careers,careers,3853,1923,false,2016-12-26,Manchester
+ACC00285,ORG0146,@apex_founder73,Apex Labs PLC Founder,founder,2701,328,false,2020-11-25,Manchester
+ACC00286,ORG0147,@apex_founder63,Apex Labs Co Founder,founder,3394,959,false,2022-04-01,Dubai
+ACC00287,ORG0148,@ember_founder23,Ember Energy PLC Founder,founder,1279,587,true,2017-03-14,Lagos
+ACC00288,ORG0148,@ember_careers52,Ember Energy PLC Careers,careers,4,2630,true,2011-09-01,Lagos
+ACC00289,ORG0148,@ember38,Ember Energy PLC,official,1385,1985,false,2010-07-21,Lagos
+ACC00290,ORG0149,@atlas_founder19,Atlas Bank PLC Founder,founder,2142,985,false,2022-08-07,Abu Dhabi
+ACC00291,ORG0150,@helix_support94,Helix Media Co Support,support,1974,2381,true,2011-07-03,Kumasi
